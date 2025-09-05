@@ -1,0 +1,177 @@
+ body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-image: url(bg-betowa.webp);
+      background:  cover;
+      background-position: center;
+    }
+
+    header nav {
+      display: flex;
+      align-items: center;
+      background-color: #100a61;
+      padding: 10px;
+      color: white;
+      position:sticky;
+      top: 10;
+      z-index: 100;
+      justify-content: flex-end;
+    }
+
+    .sena-logo {
+      margin-right: 20px;
+      width: 120px;
+      height: 120px;
+      object-fit: contain;
+    }
+
+    #Betowa {
+      flex-grow: 1;
+      font-size: 1.5rem;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #316c83;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 4rem 1rem 3rem;
+      background: rgba(255, 255, 255, 0.6);
+      max-width: 900px;
+      margin: 0 auto 2rem;
+      border-radius: 12px;
+    }
+
+    .hero h2 {
+      font-size: 2.5rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .searchbar {
+      display: inline-flex;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+    }
+
+    .searchbar input {
+      padding: 0.5rem 1rem;
+      width: 270px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+    }
+
+    .searchbar button {
+      padding: 0.5rem 1rem;
+      background: #100a61;
+      color: #fff;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+
+    .searchbar button:hover {
+      background-color: #100a61;
+    }
+
+    /* Cursos container */
+    .cursos-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 1rem 1rem 4rem;
+      max-width: 1200px;
+      margin: 0 auto;
+      gap: 1rem;
+    }
+
+    .curso {
+      background: #ffffff;
+      border: 1px solid #333;
+      border-radius: 8px;
+      padding: 1rem;
+      width: 250px;
+      box-shadow: 0 2px 8px rgba(138, 125, 56, 0.3);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: rgb(0, 0, 0);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .curso:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.7);
+    }
+
+    .curso h3 {
+      margin-top: 0;
+      margin-bottom: 0.5rem;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+
+    .curso p {
+      flex-grow: 1;
+      font-size: 0.9rem;
+      color: #574e4e;
+    }
+
+    .curso button {
+      margin-top: 1rem;
+      padding: 0.5rem;
+      width: 100%;
+      border: none;
+      background: #100a61;
+      color: #fff;
+      cursor: pointer;
+      font-weight: 600;
+      border-radius: 6px;
+      transition: background-color 0.3s ease;
+    }
+
+    .curso button:hover {
+      background-color: #3b2f9a;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      background: #100a61;
+      padding: 1rem;
+      margin-top: 10rem;
+    }
+
+    .footer-image {
+      width: 700px;
+      height: 30px;
+      margin-top: 5px;
+    }
+
+    @media (max-width: 600px) {
+      .hero h2 {
+        font-size: 1.8rem;
+      }
+
+      .searchbar input {
+        width: 180px;
+      }
+
+      .curso {
+        width: 90%;
+      }
+    }
+
+    
